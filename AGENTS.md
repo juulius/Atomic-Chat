@@ -1,5 +1,9 @@
 # AGENTS.md — Atomic Chat
 
+## Fork-specific Turing Enhanced workflow
+
+This section applies on the fork integration branch `turing-enhanced` and its task branches, not to upstream `main`. Before any fork task, read [Turing project handoff](docs/turing/PROJECT.md) and its linked engine master roadmap/status. Follow the original project rules below as well. Keep main upstream-only; work through focused PRs targeting turing-enhanced. Check open work and actual evidence, select one unblocked roadmap item, and update the live handoff with tests, blockers and next action before finishing. Do not execute unreviewed public code on private runners or claim untested GPU compatibility. Bootstrap documentation is owner-requested; subsequent merges require owner approval or an approved gate.
+
 Operating instructions for AI coding agents in this repository.
 Everything here applies to **every** task. Anything that applies only sometimes
 lives behind a link — follow the link when the task needs it.
